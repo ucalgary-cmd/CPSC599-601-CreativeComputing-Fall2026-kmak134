@@ -10,7 +10,12 @@ to CPSC 599+601 Creative Computing!
 
 ![](images/logos/CMD-green.svg)
 
-# Contents
+## Contents
 
 - [Individual Pitch](individual-pitch.html)
-- Interactive Presentations (to be added)
+- [Interactive Presentation Audio](interactive-presentation-audio.html)
+- [Interactive Presentation Interaction](interactive-presentation-interaction.html)
+- [Interactive Presentation Touch](interactive-presentation-touch.html)
+- [Interactive Presentation Vision](interactive-presentation-vision.html)
+- [Project Pitch](project-pitch.html)
+- [Final Version Showcase](final-version-showcase.html)

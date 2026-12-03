@@ -1,0 +1,33 @@
+---
+# Extends metadata from _quarto.yml
+subtitle: "Project Documentation"
+date: 2026-11-25'
+format: 
+  html:
+    toc: true
+    code-fold: true
+---
+
+# Foreword
+
+A simple static website (GitHub Pages) to showcase your project, made with Quarto, with text, images, videos.
+
+(Optional) Draft this documentation as a publication, if you want to continue your project as research project throughout and after the term. 
+If you do so work in the current document, target 2 pages (poster) to 4 pages (demo) (or 2000 to 4000 words as for [NIME 2027](https://www.nime2027.org/call/papers) or [2026](https://nime2026.org/call/papers/)), follow recommendations from meta paper [Catchy Titles Are Good: But Avoid Being Cute](https://faculty.washington.edu/wobbrock/pubs/Wobbrock-2015.pdf) on how to write (HCI) papers, minus evaluation that you did not have time for. Remember: [Usability evaluation considered harmful (some of the time)](https://dl.acm.org/doi/10.1145/1357054.1357074) anyway!
+
+# Abstract
+
+Summarize your contribution in 200 words.
+
+# Introduction and motivation
+
+An introduction that motivates your project idea. 
+May include a related work review if you are targeting a publication.
+
+# System
+
+A description of your system including interaction modalities with a short demo video.
+
+# Discussion
+
+The evolution of your system across low-, high-fidelity prototyping, final version, and potential future work.

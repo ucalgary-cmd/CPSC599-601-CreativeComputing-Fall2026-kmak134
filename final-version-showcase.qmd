@@ -1,0 +1,25 @@
+---
+# Extends metadata from _quarto.yml
+subtitle: "Final Version Showcase"
+date: 2026-12-02
+---
+
+<!-- Polish your system -->
+
+# Contents
+- VR Music Lab Maker
+- Built with Unity and C#
+- Using Meta Quest 3S and Pro Controllers provided by my supervisor Matthew Lakier
+- Unfortunately, could only get VR setup working on desktop and not my laptop (maybe my error in setup or because my desktop has a GPU)
+
+## Demo
+{{< video videos/CreativeComputing_VRMusicLabDemoEdited.mp4 >}}
+
+## Kirby Song Demo
+{{< video videos/KirbyGreenGreensDemoCut.mp4 >}}
+
+# Future Work
+- Add more time signatures (right now, just standard 4/4 time signature)
+- Add better background and visual effects when playing the notes (background reacts to certain note types)
+- More instruments.
+- Add ability to save and export songs. 

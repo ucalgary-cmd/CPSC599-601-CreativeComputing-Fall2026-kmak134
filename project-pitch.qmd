@@ -16,8 +16,8 @@ Author: "Kevin Mak"
 ---
 
 - Will use Meta Quest 3 headset (provided by my supervisor Matthew Lakier)
-- Prior research has found that using a head direction pointer is a good substitute for eye gaze tracking
-    - Cheaper, more accessible, doesn't require complex eye tracking hardware
+- Prior research has found that using a head direction pointer is a good substitute for eye gaze tracking 
+    - Cheaper, more accessible, dosesn't require complex eye tracking hardware
 - Quest 3 also has built-in hand tracking using the headset's camera, want to experiment with this
 
 ::: {style="text-align: center;"}
@@ -44,4 +44,4 @@ Author: "Kevin Mak"
 
 - 1-2 people.
 - Clarification of potential third-party help, e.g.:
-  - Probably will use AI for general software development assistance as I'm not experienced with VR development. 
+  - Probably will use AI for general software development and debugging assistance as I'm not experienced with VR development. 

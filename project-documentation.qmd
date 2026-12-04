@@ -17,16 +17,24 @@ If you do so work in the current document, target 2 pages (poster) to 4 pages (d
 
 # Abstract
 
-Summarize your contribution in 200 words.
+For my creative computing project, I developed a virtual reality (VR) music maker inspired by Google's Chrome Song Maker, which I frequently used when I was younger to make short piano and 8-bit melodies inspired by video game music. Upon launch, the user sees a 20x15 note grid spanning two full octaves of the C major scale vertically. Pointing at a specific square with your controller and pressing the grip button will place a note corresponding to the current instrument. Pressing the A button will switch to a ‘head-gaze cursor’ control scheme, where a ray cast from the headset’s directional orientation can be used to select note placements and interact with the app as an alternative to the controllers. Buttons below the note grid will play or pause the notes placed in succession, along with a slider to change the tempo. This project was a fun exercise in VR and Unity development, and spans several interaction modalities like vision, audio and interaction through various gesture-driven control schemes. Future work to improve this application can make music making more immersive and engaging relative to conventional desktop digital audio workstations (DAW). 
 
 # Introduction and motivation
 
-An introduction that motivates your project idea. 
-May include a related work review if you are targeting a publication.
+When I was younger, I used to play around with Google's Chrome Music Lab Song Maker to make short piano and 8-bit melodies inspired by video game music. It was a simple and intuitive application that didn't require any external downloads nor any complex knowledge of music production.
+
+Now as a graduate student, I'm leaning towards that musical side of my childhood for my research project which studies the effects of non-verbal gestures on interpersonal collaboration between musicians in virtual reality (VR). A particular non-verbal gesture musician's highlighted for their importance to coordination was eye contact/gaze, and how this was not adequately supported by current VR collaboration systems [1]. High-fidelity eye tracking hardware is expensive, but prior work has found that in VR, an eye-gaze ray out of the headset position in the direction a user is looking is a good approximation for eye contact [2]. 
+
+When ideating a concept for my creative computing project, the audio interaction modality stood out to me as an opportunity to replicate an application similar to the Chrome Song Maker. Additionally, I also saw the opportunity to get some experience with VR and Unity development before I begin my research project in the coming months. With these in mind, I decided to make VR Music Maker application with two control schemes, standard interaction with a controller and a 'eye-gaze' cursor that is a ray casted out from the direction the headset is facing.
 
 # System
+Demo Video:
+{{< video videos/CreativeComputing_VRMusicLabDemoEdited.mp4 >}}
 
-A description of your system including interaction modalities with a short demo video.
+When starting the application, the user sees a 20x15 note grid that can be scrolled horizontally with the controller's thumbsticks. Vertically, the note grid spans two full octaves of the C major scale, with C3 (one octave lower than middle C) at the very bottom to C5 (one octave higher than middle C) at the top. Pointing at a specific square with your controller and pressing the grip button will place a note corresponding to the current instrument. Instruments can be switched with the 'B' button, which opens a radial menu to switch between piano, strings, and bells. Pressing the 'A' button toggles control schemes between the controller scheme and the eye-gaze cursor scheme. The cursor scheme will let users to select note placements and interact with the application through the directional orientation of your head, which has accessibility purposes if hand/arm movement is a limitation. Pressing the thumbstick will toggle accidentals on the notes, allowing users to place flats or sharps of the current note. Finally, various buttons below the note grid allow the user to hear the notes they have placed in succession. The green button plays the song, the red button pauses the song, and the grey button clears all placed notes. There is also a slider that the user can drag that changes the tempo of the played song. 
+
+This project spans multiple interaction modalities. The most prominant ones are vision and audio. VR is inherently vision-based as you perceive the virtual environment through the headset, and audio is covered by the different sounds users hear when they place notes or listen to the song they made via their note placements. Interaction is also covered through the two different control schemes, where the user can interact with the note roll with either the controller to select notes via their hand positions, or with the eye-gaze cursor to select notes via their head position/directional orientation. Touch/Haptics is also lightly touched on as a light vibration occurs through the controller when the user places a note. 
+
 
 # Discussion
 

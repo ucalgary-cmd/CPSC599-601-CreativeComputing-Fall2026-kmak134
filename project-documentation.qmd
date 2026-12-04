@@ -1,19 +1,12 @@
 ---
 # Extends metadata from _quarto.yml
 subtitle: "Project Documentation"
-date: 2026-11-25'
+date: 2026-12-04'
 format: 
   html:
     toc: true
     code-fold: true
 ---
-
-# Foreword
-
-A simple static website (GitHub Pages) to showcase your project, made with Quarto, with text, images, videos.
-
-(Optional) Draft this documentation as a publication, if you want to continue your project as research project throughout and after the term. 
-If you do so work in the current document, target 2 pages (poster) to 4 pages (demo) (or 2000 to 4000 words as for [NIME 2027](https://www.nime2027.org/call/papers) or [2026](https://nime2026.org/call/papers/)), follow recommendations from meta paper [Catchy Titles Are Good: But Avoid Being Cute](https://faculty.washington.edu/wobbrock/pubs/Wobbrock-2015.pdf) on how to write (HCI) papers, minus evaluation that you did not have time for. Remember: [Usability evaluation considered harmful (some of the time)](https://dl.acm.org/doi/10.1145/1357054.1357074) anyway!
 
 # Abstract
 
@@ -23,19 +16,52 @@ For my creative computing project, I developed a virtual reality (VR) music make
 
 When I was younger, I used to play around with Google's Chrome Music Lab Song Maker to make short piano and 8-bit melodies inspired by video game music. It was a simple and intuitive application that didn't require any external downloads nor any complex knowledge of music production.
 
-Now as a graduate student, I'm leaning towards that musical side of my childhood for my research project which studies the effects of non-verbal gestures on interpersonal collaboration between musicians in virtual reality (VR). A particular non-verbal gesture musician's highlighted for their importance to coordination was eye contact/gaze, and how this was not adequately supported by current VR collaboration systems [1]. High-fidelity eye tracking hardware is expensive, but prior work has found that in VR, an eye-gaze ray out of the headset position in the direction a user is looking is a good approximation for eye contact [2]. 
+Now as a graduate student, I'm leaning towards that musical side of my childhood for my research project which studies the effects of non-verbal gestures on interpersonal collaboration between musicians in virtual reality (VR). A particular non-verbal gesture that musician's highlighted for their importance to coordination was eye contact/gaze, and how gaze was not adequately supported by current VR music collaboration systems [1]. High-fidelity eye tracking hardware is expensive, but prior work has found that in VR, an eye-gaze ray out of the headset position in the direction a user is looking is a good approximation for eye contact [2]. 
 
-When ideating a concept for my creative computing project, the audio interaction modality stood out to me as an opportunity to replicate an application similar to the Chrome Song Maker. Additionally, I also saw the opportunity to get some experience with VR and Unity development before I begin my research project in the coming months. With these in mind, I decided to make VR Music Maker application with two control schemes, standard interaction with a controller and a 'eye-gaze' cursor that is a ray casted out from the direction the headset is facing.
+When ideating a concept for my creative computing project, the audio interaction modality stood out to me as an opportunity to replicate an application similar to the Chrome Song Maker. Additionally, I also saw the opportunity to get some experience with VR and Unity development before I begin my research project in the coming months. In particular, I wanted to experience how feasible it was to develop and interact with VR applications using an eye-gaze ray as it could be a potential area of interest for my research project. With these in mind, I decided to make VR Music Maker application with two control schemes, standard interaction with a controller and a 'eye-gaze cursor' that is a ray casted out from the direction the headset is facing.
 
 # System
-Demo Video:
+**Demo Video:**
 {{< video videos/CreativeComputing_VRMusicLabDemoEdited.mp4 >}}
 
-When starting the application, the user sees a 20x15 note grid that can be scrolled horizontally with the controller's thumbsticks. Vertically, the note grid spans two full octaves of the C major scale, with C3 (one octave lower than middle C) at the very bottom to C5 (one octave higher than middle C) at the top. Pointing at a specific square with your controller and pressing the grip button will place a note corresponding to the current instrument. Instruments can be switched with the 'B' button, which opens a radial menu to switch between piano, strings, and bells. Pressing the 'A' button toggles control schemes between the controller scheme and the eye-gaze cursor scheme. The cursor scheme will let users to select note placements and interact with the application through the directional orientation of your head, which has accessibility purposes if hand/arm movement is a limitation. Pressing the thumbstick will toggle accidentals on the notes, allowing users to place flats or sharps of the current note. Finally, various buttons below the note grid allow the user to hear the notes they have placed in succession. The green button plays the song, the red button pauses the song, and the grey button clears all placed notes. There is also a slider that the user can drag that changes the tempo of the played song. 
+When starting the application, the user sees a 20x15 note grid that can be scrolled horizontally with the controller's thumbsticks. Vertically, the note grid spans two full octaves of the C major scale, with C3 (one octave lower than middle C) at the very bottom to C5 (one octave higher than middle C) at the top. Pointing at a specific square with your controller and pressing the grip button will place a note corresponding to the current instrument. 
+
+Instruments can be switched with the 'B' button, which opens a radial menu to switch between piano, strings, and bells. 
+
+Pressing the 'A' button toggles control schemes between the controller scheme and the eye-gaze cursor scheme. The cursor scheme will let users to select note placements and interact with the application through the directional orientation of your head, which has accessibility purposes if hand/arm movement is a limitation. 
+
+Pressing the thumbstick will toggle accidentals on the notes, allowing users to place flats or sharps of the current note. 
+
+Finally, various buttons below the note grid allow the user to hear the notes they have placed in succession. The green button plays the song, the red button pauses the song, and the grey button clears all placed notes. There is also a slider that the user can drag that changes the tempo of the played song. 
 
 This project spans multiple interaction modalities. The most prominant ones are vision and audio. VR is inherently vision-based as you perceive the virtual environment through the headset, and audio is covered by the different sounds users hear when they place notes or listen to the song they made via their note placements. Interaction is also covered through the two different control schemes, where the user can interact with the note roll with either the controller to select notes via their hand positions, or with the eye-gaze cursor to select notes via their head position/directional orientation. Touch/Haptics is also lightly touched on as a light vibration occurs through the controller when the user places a note. 
 
+**Kirby Song Demo (Green Greens)**
+
+{{< video videos/KirbyGreenGreensDemoCut.mp4 >}}
 
 # Discussion
 
-The evolution of your system across low-, high-fidelity prototyping, final version, and potential future work.
+Throughout the course, my project spanned several versions of prototyping. For my low-fidelity prototype, I sketched my system with pen and paper outlining what the system could look like and essential features like the two control schemes (controllers vs. eye-gaze cursor) and settings the user can change. It also included some ideas that did not make it into the final version due to lack of time, like the option for making percussion beats with different gestures like head nods or swinging the controller up and down, and different backgrounds that reacted to special notes that the user placed.
+
+**Low-Fidelity Sketch:**
+
+![](images\diagrams\LowFidelitySketch.jpeg){height="550px"}
+
+For my high-fidelity prototype, I made a non-VR prototype in Unity that was controlled through the computer mouse. Users could drag and drop notes from the side onto the note grid, and buttons below the grid could play the placed notes in succession. This high-fidelity prototype gave me a good idea of how it would translate to the final VR version, along with some changes that could be changed in the final version (instead of drag and dropping the notes, just clicking a note tile on the grid is more intuitive). 
+
+**High-Fidelity Prototype Demo:**
+
+{{< video videos/CreativeComputing_VRMusicLabDemoEdited.mp4 >}}
+
+
+The final version of my project as showcased in the 'System' section above integrated VR controls and added some new features. The two different control schemes were the primary additions, where users could interact with the note grid either with the controllers or an eye-gaze cursor for selecting note placements. Another important addition was adding a note toggle for accidentals, which allows for the placement of flat or sharp notes onto the grid which enables greater musical freedom without being limited to just natural notes. Like I previously mentioned, I changed note placements to a simple point and click on the note tile instead of drag and drop in the high-fidelity prototype as it felt more intuitive, and I expanded the length of the note grid to allow for more note placements that the user can scroll horizontly with the thumbsticks. 
+
+Potential future work includes adding more time signatures, as my system currently only supports standard 4/4 time signature. I would also like to add different backgrounds and visual effects that react to certain interactions with the system (like the background reacting to certain note placements or beats), in order to make the VR music making process more engaging and immersive than conventional desktop DAWs. Finally, adding the ability to save and export their created songs would enable users to save their progress and share their final creations. 
+
+# References
+[1] Alberto Boem, Victor Casado, Luca Bucciarelli, and Luca Turchet. 2026. Plug the Guitar In Before You Put the Headset On: Co-designing a Mixed Reality Collaborative Application with Professional Musicians. In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, April 13, 2026. ACM, Barcelona Spain, 1–20. https://doi.org/10.1145/3772318.3793871
+
+[2] Peng Wang, Xiaoliang Bai, Mark Billinghurst, Shusheng Zhang, Weiping He, Dechuan Han, Yue Wang, Haitao Min, Weiqi Lan, and Shu Han. 2020. Using a Head Pointer or Eye Gaze: The Effect of Gaze on Spatial AR Remote Collaboration for Physical Tasks. Interacting with Computers 32, 2 (March 2020), 153–169. https://doi.org/10.1093/iwcomp/iwaa012
+
+

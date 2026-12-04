@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Kevin Mak   ">
-<meta name="dcterms.date" content="2026-11-25">
+<meta name="dcterms.date" content="2026-12-04">
 
 <title>CPSC 599+601 Creative Computing</title>
 <style>
@@ -34,35 +34,38 @@ ul.task-list li input[type="checkbox"] {
 <script src="project-documentation_files/libs/clipboard/clipboard.min.js"></script>
 <script src="project-documentation_files/libs/quarto-html/quarto.js" type="module"></script>
 <script src="project-documentation_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="project-documentation_files/libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="project-documentation_files/libs/quarto-html/popper.min.js"></script>
 <script src="project-documentation_files/libs/quarto-html/tippy.umd.min.js"></script>
 <script src="project-documentation_files/libs/quarto-html/anchor.min.js"></script>
 <link href="project-documentation_files/libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="project-documentation_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="project-documentation_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="project-documentation_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="project-documentation_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="project-documentation_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="project-documentation_files/libs/bootstrap/bootstrap-943e08653f4bd8ac7ab9292bfc489267.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="project-documentation_files/libs/quarto-contrib/videojs/video.min.js"></script>
+<link href="project-documentation_files/libs/quarto-contrib/videojs/video-js.css" rel="stylesheet">
 
 
 </head>
 
-<body class="quarto-light">
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
 <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-  <nav id="TOC" role="doc-toc" class="toc-active">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#foreword" id="toc-foreword" class="nav-link active" data-scroll-target="#foreword">Foreword</a></li>
-  <li><a href="#abstract" id="toc-abstract" class="nav-link" data-scroll-target="#abstract">Abstract</a></li>
+  <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Abstract</a></li>
   <li><a href="#introduction-and-motivation" id="toc-introduction-and-motivation" class="nav-link" data-scroll-target="#introduction-and-motivation">Introduction and motivation</a></li>
   <li><a href="#system" id="toc-system" class="nav-link" data-scroll-target="#system">System</a></li>
   <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 </nav>
 </div>
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -93,7 +96,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 25, 2026</p>
+      <p class="date">December 4, 2026</p>
     </div>
   </div>
   
@@ -105,26 +108,43 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="foreword" class="level1">
-<h1>Foreword</h1>
-<p>A simple static website (GitHub Pages) to showcase your project, made with Quarto, with text, images, videos.</p>
-<p>(Optional) Draft this documentation as a publication, if you want to continue your project as research project throughout and after the term. If you do so work in the current document, target 2 pages (poster) to 4 pages (demo) (or 2000 to 4000 words as for <a href="https://www.nime2027.org/call/papers">NIME 2027</a> or <a href="https://nime2026.org/call/papers/">2026</a>), follow recommendations from meta paper <a href="https://faculty.washington.edu/wobbrock/pubs/Wobbrock-2015.pdf">Catchy Titles Are Good: But Avoid Being Cute</a> on how to write (HCI) papers, minus evaluation that you did not have time for. Remember: <a href="https://dl.acm.org/doi/10.1145/1357054.1357074">Usability evaluation considered harmful (some of the time)</a> anyway!</p>
-</section>
 <section id="abstract" class="level1">
 <h1>Abstract</h1>
-<p>Summarize your contribution in 200 words.</p>
+<p>For my creative computing project, I developed a virtual reality (VR) music maker inspired by Google’s Chrome Song Maker, which I frequently used when I was younger to make short piano and 8-bit melodies inspired by video game music. Upon launch, the user sees a 20x15 note grid spanning two full octaves of the C major scale vertically. Pointing at a specific square with your controller and pressing the grip button will place a note corresponding to the current instrument. Pressing the A button will switch to a ‘head-gaze cursor’ control scheme, where a ray cast from the headset’s directional orientation can be used to select note placements and interact with the app as an alternative to the controllers. Buttons below the note grid will play or pause the notes placed in succession, along with a slider to change the tempo. This project was a fun exercise in VR and Unity development, and spans several interaction modalities like vision, audio and interaction through various gesture-driven control schemes. Future work to improve this application can make music making more immersive and engaging relative to conventional desktop digital audio workstations (DAW).</p>
 </section>
 <section id="introduction-and-motivation" class="level1">
 <h1>Introduction and motivation</h1>
-<p>An introduction that motivates your project idea. May include a related work review if you are targeting a publication.</p>
+<p>When I was younger, I used to play around with Google’s Chrome Music Lab Song Maker to make short piano and 8-bit melodies inspired by video game music. It was a simple and intuitive application that didn’t require any external downloads nor any complex knowledge of music production.</p>
+<p>Now as a graduate student, I’m leaning towards that musical side of my childhood for my research project which studies the effects of non-verbal gestures on interpersonal collaboration between musicians in virtual reality (VR). A particular non-verbal gesture that musician’s highlighted for their importance to coordination was eye contact/gaze, and how gaze was not adequately supported by current VR music collaboration systems [1]. High-fidelity eye tracking hardware is expensive, but prior work has found that in VR, an eye-gaze ray out of the headset position in the direction a user is looking is a good approximation for eye contact [2].</p>
+<p>When ideating a concept for my creative computing project, the audio interaction modality stood out to me as an opportunity to replicate an application similar to the Chrome Song Maker. Additionally, I also saw the opportunity to get some experience with VR and Unity development before I begin my research project in the coming months. In particular, I wanted to experience how feasible it was to develop and interact with VR applications using an eye-gaze ray as it could be a potential area of interest for my research project. With these in mind, I decided to make VR Music Maker application with two control schemes, standard interaction with a controller and a ‘eye-gaze cursor’ that is a ray casted out from the direction the headset is facing.</p>
 </section>
 <section id="system" class="level1">
 <h1>System</h1>
-<p>A description of your system including interaction modalities with a short demo video.</p>
+<p><strong>Demo Video:</strong> </p><div class="quarto-video"><video id="video_shortcode_videojs_video3" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="videos/CreativeComputing_VRMusicLabDemoEdited.mp4"></video></div><p></p>
+<p>When starting the application, the user sees a 20x15 note grid that can be scrolled horizontally with the controller’s thumbsticks. Vertically, the note grid spans two full octaves of the C major scale, with C3 (one octave lower than middle C) at the very bottom to C5 (one octave higher than middle C) at the top. Pointing at a specific square with your controller and pressing the grip button will place a note corresponding to the current instrument.</p>
+<p>Instruments can be switched with the ‘B’ button, which opens a radial menu to switch between piano, strings, and bells.</p>
+<p>Pressing the ‘A’ button toggles control schemes between the controller scheme and the eye-gaze cursor scheme. The cursor scheme will let users to select note placements and interact with the application through the directional orientation of your head, which has accessibility purposes if hand/arm movement is a limitation.</p>
+<p>Pressing the thumbstick will toggle accidentals on the notes, allowing users to place flats or sharps of the current note.</p>
+<p>Finally, various buttons below the note grid allow the user to hear the notes they have placed in succession. The green button plays the song, the red button pauses the song, and the grey button clears all placed notes. There is also a slider that the user can drag that changes the tempo of the played song.</p>
+<p>This project spans multiple interaction modalities. The most prominant ones are vision and audio. VR is inherently vision-based as you perceive the virtual environment through the headset, and audio is covered by the different sounds users hear when they place notes or listen to the song they made via their note placements. Interaction is also covered through the two different control schemes, where the user can interact with the note roll with either the controller to select notes via their hand positions, or with the eye-gaze cursor to select notes via their head position/directional orientation. Touch/Haptics is also lightly touched on as a light vibration occurs through the controller when the user places a note.</p>
+<p><strong>Kirby Song Demo (Green Greens)</strong></p>
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="videos/KirbyGreenGreensDemoCut.mp4"></video></div>
 </section>
 <section id="discussion" class="level1">
 <h1>Discussion</h1>
-<p>The evolution of your system across low-, high-fidelity prototyping, final version, and potential future work.</p>
+<p>Throughout the course, my project spanned several versions of prototyping. For my low-fidelity prototype, I sketched my system with pen and paper outlining what the system could look like and essential features like the two control schemes (controllers vs.&nbsp;eye-gaze cursor) and settings the user can change. It also included some ideas that did not make it into the final version due to lack of time, like the option for making percussion beats with different gestures like head nods or swinging the controller up and down, and different backgrounds that reacted to special notes that the user placed.</p>
+<p><strong>Low-Fidelity Sketch:</strong></p>
+<p><img src="images\diagrams\LowFidelitySketch.jpeg" height="550"></p>
+<p>For my high-fidelity prototype, I made a non-VR prototype in Unity that was controlled through the computer mouse. Users could drag and drop notes from the side onto the note grid, and buttons below the grid could play the placed notes in succession. This high-fidelity prototype gave me a good idea of how it would translate to the final VR version, along with some changes that could be changed in the final version (instead of drag and dropping the notes, just clicking a note tile on the grid is more intuitive).</p>
+<p><strong>High-Fidelity Prototype Demo:</strong></p>
+<div class="quarto-video"><video id="video_shortcode_videojs_video2" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="videos/CreativeComputing_VRMusicLabDemoEdited.mp4"></video></div>
+<p>The final version of my project as showcased in the ‘System’ section above integrated VR controls and added some new features. The two different control schemes were the primary additions, where users could interact with the note grid either with the controllers or an eye-gaze cursor for selecting note placements. Another important addition was adding a note toggle for accidentals, which allows for the placement of flat or sharp notes onto the grid which enables greater musical freedom without being limited to just natural notes. Like I previously mentioned, I changed note placements to a simple point and click on the note tile instead of drag and drop in the high-fidelity prototype as it felt more intuitive, and I expanded the length of the note grid to allow for more note placements that the user can scroll horizontly with the thumbsticks.</p>
+<p>Potential future work includes adding more time signatures, as my system currently only supports standard 4/4 time signature. I would also like to add different backgrounds and visual effects that react to certain interactions with the system (like the background reacting to certain note placements or beats), in order to make the VR music making process more engaging and immersive than conventional desktop DAWs. Finally, adding the ability to save and export their created songs would enable users to save their progress and share their final creations.</p>
+</section>
+<section id="references" class="level1">
+<h1>References</h1>
+<p>[1] Alberto Boem, Victor Casado, Luca Bucciarelli, and Luca Turchet. 2026. Plug the Guitar In Before You Put the Headset On: Co-designing a Mixed Reality Collaborative Application with Professional Musicians. In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, April 13, 2026. ACM, Barcelona Spain, 1–20. https://doi.org/10.1145/3772318.3793871</p>
+<p>[2] Peng Wang, Xiaoliang Bai, Mark Billinghurst, Shusheng Zhang, Weiping He, Dechuan Han, Yue Wang, Haitao Min, Weiqi Lan, and Shu Han. 2020. Using a Head Pointer or Eye Gaze: The Effect of Gaze on Spatial AR Remote Collaboration for Physical Tasks. Interacting with Computers 32, 2 (March 2020), 153–169. https://doi.org/10.1093/iwcomp/iwaa012</p>
 </section>
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div></div></section></div></main>
@@ -207,7 +227,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -216,8 +237,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -231,6 +313,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -393,44 +476,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -529,7 +622,13 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
+<script>videojs(video_shortcode_videojs_video1);</script>
+<script>videojs(video_shortcode_videojs_video2);</script>
+<script>videojs(video_shortcode_videojs_video3);</script>
 
 
 

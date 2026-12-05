@@ -5,7 +5,7 @@ https://github.com/ucalgary-cmd/CPSC599-601-CreativeComputing-Template-Individua
 ## Author
 
 - (template) [Christian Frisson](https://profiles.ucalgary.ca/christian-frisson), University of Calgary
-- (repository): you!
+- (repository): Kevin Mak
 
 ## Development
 

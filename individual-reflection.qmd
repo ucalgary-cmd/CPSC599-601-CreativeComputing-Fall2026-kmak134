@@ -1,0 +1,21 @@
+---
+# Extends metadata from _quarto.yml
+subtitle: "Individual Reflection"
+date: 2026-12-04
+format: 
+  html:
+    toc: true
+    code-fold: true
+---
+
+
+# Individual Reflection
+Throughout this course, I have learned a lot about creative computing and the various interaction modalities I can draw from to make my future projects more engaging. When I was coming up with a project idea for my initial individual pitch at the start of the course, the audio modality stood out to me as an opportunity to incorporate my musical background into my project. Additionally, I knew my research would focus on virtual reality (VR), so I wanted to incorporate VR into this project. During the initial individual pitch at the start of the term, I drew a rough sketch of my VR music maker idea that included several gesture-based controls and potential features. Throughout the course, the interactive presentations we did on different interaction modalities helped refine and focus my project idea.
+
+First, I treated the audio interactive presentation as an opportunity to make an early low-fidelity prototype of producing music notes through keyboard interaction. With Plugdata, keyboard inputs were mapped to Musical Instrument Digital Interface (MIDI) notes, which were transformed and converted to MIDI instructions that were sent to a sample player software called sforzando to play piano audio. Learning about this process of converting MIDI instructions to instrument audio was a great experience, and I later used the same technique in the final version of my project. Next, my visual interactive presentation expanded on the previous audio project by adding visual feedback to the corresponding MIDI notes by overlaying colored notes that appeared above a keyboard with p5.js. This motivated me to try to incorporate some visual feedback to my final project, such as different colored note types or reactive backgrounds that were influenced by your actions in the app. The following two interactive presentations, haptics and interaction, were fun projects to work on but ultimately were not very relevant to my final project. 
+
+For my project pitch, I refined my individual pitch to incorporate some ideas that I wanted to explore for my research. By this point, I settled on my research topic of studying the effects of non-verbal gestures on interpersonal coordination between musicians in VR. During my literature review, I came across a paper that found that a head-gaze ray coming out of the user’s headset was a good and cheaper alternative to high-fidelity eye tracking. Since I also wanted to incorporate a similar implementation of the head-gaze ray in my research project, I decided to also incorporate it into the VR music maker project to see how complex it would be to implement code-wise (which was simpler than I expected), and experience how it felt to use it to interact with a VR application. Thus for my final project, I focused on implementing two control schemes, either selecting note placements either with the hand controllers, or through the head-gaze cursor. 
+
+Reflecting on my final project, I was able to successfully implement the core features I deemed necessary for this project. The most prominent feature I successfully implemented were the two control schemes (controller and head-gaze cursor), adding different ways to interact with the app where the head-gaze cursor can serve as an accessibility alternative in case hand/arm movement is limited for the user. Developing the head-gaze cursor was also a good exercise for my research project, as the implementation was simple and using your head as a cursor was not as disorienting as I thought. Regrettably, there were some features I could not finish in time. First, adding a background with visual effects that reacted to certain note types when the song was played could have made the music making experience more engaging. Additionally, I was not able to include more non-verbal gesture interactions. For example, I planned on making the method for scrolling the note grid a swipe with the controller instead of just pushing the thumbsticks left and right. These would give users more options to interact with the app. 
+
+Overall, I am happy with the final result of my project, and I greatly enjoyed my experience with this course. 
